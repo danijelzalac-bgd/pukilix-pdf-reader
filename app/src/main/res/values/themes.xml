@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.PukilixPdf" parent="Theme.AppCompat.NoActionBar">
+        <item name="colorPrimary">#0F172A</item>
+        <item name="colorPrimaryDark">#020617</item>
+        <item name="colorAccent">#38BDF8</item>
+        <item name="android:windowBackground">#0B1120</item>
+        <item name="android:statusBarColor">#020617</item>
+        <item name="android:navigationBarColor">#020617</item>
+    </style>
+</resources>
