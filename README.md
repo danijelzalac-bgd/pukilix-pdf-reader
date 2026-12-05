@@ -2,6 +2,8 @@
 
 **Zero-permission, ad-free, tracker-free, 100% offline open-source PDF Reader for Android.**
 
+📥 **Download APK (v1.0.0 — 775 KB):** [pukilix-pdf-reader-v1.0.0.apk](https://github.com/danijelzalacbgd-star/pukilix-pdf-reader/releases/download/v1.0.0/pukilix-pdf-reader-v1.0.0.apk) (or see [Releases](https://github.com/danijelzalacbgd-star/pukilix-pdf-reader/releases/tag/v1.0.0) / [`apk/pukilix-pdf-reader-v1.0.0.apk`](apk/pukilix-pdf-reader-v1.0.0.apk))
+
 Built with pure Java, AndroidX, and Android's native `PdfRenderer` + Storage Access Framework (`ACTION_OPEN_DOCUMENT`) — no bloated third-party SDKs, no ads, no telemetry, and **not even the `INTERNET` permission** in `AndroidManifest.xml`.
 
 ---
