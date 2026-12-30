@@ -10,7 +10,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 /**
- * Stores recent PDF URIs and last-read page numbers locally in SharedPreferences.
+ * Stores recent PDF URIs, last-read page numbers, and theme preference locally in SharedPreferences.
  * Zero network, zero analytics.
  */
 public final class RecentStore {
@@ -40,8 +40,11 @@ public final class RecentStore {
         prefs = context.getSharedPreferences(PREFS, Context.MODE_PRIVATE);
     }
 
-    public boolean isNightMode() {
-        return prefs.getBoolean(KEY_NIGHT, false);
+    public boolean isNightMode(boolean systemDefault) {
+        if (!prefs.contains(KEY_NIGHT)) {
+            return systemDefault;
+        }
+        return prefs.getBoolean(KEY_NIGHT, systemDefault);
     }
 
     public void setNightMode(boolean enabled) {

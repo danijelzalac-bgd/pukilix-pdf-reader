@@ -6,12 +6,13 @@
     <string name="recent_files">Nedavni PDF fajlovi</string>
     <string name="no_recent">Još nema nedavnih PDF-ova. Klikni „Otvori PDF“ ili otvori bilo koji PDF iz fajl menadžera.</string>
     <string name="page_of">Strana %1$d / %2$d</string>
+    <string name="page_progress">Strana %1$d od %2$d</string>
     <string name="go_to_page">Idi na stranu</string>
     <string name="page_hint">Unesi broj strane (1–%1$d)</string>
     <string name="go">Idi</string>
     <string name="cancel">Otkaži</string>
-    <string name="night_mode">Noć</string>
-    <string name="day_mode">Dan</string>
+    <string name="night_mode">🌙 Tamna</string>
+    <string name="day_mode">☀ Svetla</string>
     <string name="error_open">Nije moguće otvoriti ovaj PDF (možda je zaštićen lozinkom ili oštećen).</string>
     <string name="clear_recent">Očisti</string>
     <string name="zoom_reset">100%</string>

@@ -6,12 +6,13 @@
     <string name="recent_files">Recent PDFs</string>
     <string name="no_recent">No recent PDFs yet. Tap "Open PDF" or open any PDF from your file manager.</string>
     <string name="page_of">Page %1$d / %2$d</string>
+    <string name="page_progress">Page %1$d of %2$d</string>
     <string name="go_to_page">Go to page</string>
     <string name="page_hint">Enter page number (1–%1$d)</string>
     <string name="go">Go</string>
     <string name="cancel">Cancel</string>
-    <string name="night_mode">Night</string>
-    <string name="day_mode">Day</string>
+    <string name="night_mode">🌙 Dark</string>
+    <string name="day_mode">☀ Light</string>
     <string name="error_open">Could not open this PDF (it may be password-protected or corrupted).</string>
     <string name="clear_recent">Clear</string>
     <string name="zoom_reset">100%</string>
